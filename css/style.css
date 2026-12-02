@@ -1,0 +1,114 @@
+/* Background theme*/
+.portal-bg{
+    background-color: #14291D;
+    background-image:
+        radial-gradient(circle at 85% 15%, rgba(143, 99, 246, 0.22), transparent 40%),
+        radial-gradient(rgba(219, 203, 171, 0.14) 1px, transparent 1px);
+    background-size: 100%, 100%, 24px, 24px;
+}
+
+/* Translucent glass card*/
+.glass-card {
+    background: rgba(30, 56, 40, 0.65);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(219, 203, 171, 0.2);
+    box-shadow: 0 16px 36px -12px rgba(0, 0, 0, 0.4), inset 0 1px 0 0 rgba(255, 255, 255, 0.15);
+    transition: transform 0.25 ease, border-color 0.25s ease;
+}
+
+.glass-card:hover {
+    transform: translateY(-4px);
+    border-color: #8F6DF6;
+}
+
+/*Neon card*/
+.neon-gradient-card {
+    position: relative;
+    background: rgba(20, 41, 29, 0.85);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border-radius: 1.5rem;
+    z-index: 1;
+}
+
+.neon-gradient-card::before {
+    content: "";
+    position: absolute;
+    inset: -1.5px;
+    border-radius: inherit;
+    padding: 1.5px;
+    background: linear-gradient(135deg, #FF2975, #8F63F6, #00fff1);
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    mask-composite: exclude;
+    pointer-events: none;
+}
+
+.neon-gradient-card::after{
+    content: "";
+    position: absolute;
+    inset: -4px;
+    border-radius: inherit;
+    background: linear-gradient(135deg, rgba(255, 41, 117, 0.3), rgba(143, 99, 246, 0.3), rgba(0, 255, 241, 0.3));
+    filter: blur(16px);
+    z-index: -1;
+    opacity: 0.7;
+    pointer-events: none;
+}
+
+/*rainbow glow button*/
+@keyframes rainbowMove {
+    0%   { background-position: 0% 50%; }
+    50%  { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.rainbow-btn {
+    position: relative;
+    background: #0B140F;
+    color: #ffffff;
+    border-radius: 0.85rem;
+    border: 1px solid rgba( 255, 255, 255, 0.14);
+    z-index: 1;
+    transition: transform 0.2s ease, background-color 0.25s ease;
+}
+
+.rainbow-btn:hover{
+    transform: translateY(-2px);
+    background: rgba(191, 143, 211, 0.742);
+}
+
+.rainbow-btn::after {
+    content: "";
+    left:0;
+    right:0;
+    bottom: -1px;
+    height: 3px;
+    position: absolute;
+    border-radius: 9999px;
+    background: linear-gradient(90deg, #FF0080, #FF8C00, #40E0D0, #8F63F6, #FF0080);
+    background-size:200% 200%;
+    animation: rainbowMove 3.5s linear infinite;
+    filter: blur(5px);
+    z-index: -2;
+}
+
+/*Floating dock*/
+.floating-dock {
+    background: rgba(14, 31, 21, 0.85);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid rgba(219, 203, 171, 0.22);
+    box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.65), inset 0 1px 0 0 rgba(255, 255, 255, 0.15);
+}
+
+.dock-item {
+    transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.2s ease;
+}
+
+.dock-item:hover {
+    transform: translateY(-4px) scale(1.2);
+}
+
