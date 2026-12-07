@@ -52,7 +52,7 @@ if(barCanvas) {
 }
 
 // Dashboard dougnut chart
-const doughnutCanvas = document.getElementById('categoryDougnutChart');
+const doughnutCanvas = document.getElementById('categoryDoughnutChart');
 
 if (doughnutCanvas) {
   new Chart(doughnutCanvas, {
